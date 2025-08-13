@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WSG COMPANY LIMITED – Digital Business Card</title>
+  <style>
+    :root{
+      --bg1:#f5f3ff; --bg2:#ffffff; --text:#0f172a; --muted:#5b5b71;
+      --primary:#6d28d9; --btn:#6d28d9; --btnText:#fff;
+      --card:#ffffff; --shadow:0 12px 30px rgba(0,0,0,.08);
+      --chip:#fff; --chipBorder:#e9eaf1;
+      --tile:#f3f4ff; --tileBorder:#e7e7fb; --icon:#d4d4ff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--text)}
+    .wrap{max-width:520px;margin:28px auto;padding:16px}
+    .card{background:var(--card);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;border:1px solid #eef2ff}
+    .header{padding:28px 20px;background:linear-gradient(180deg,#ede9fe,#ffffff)}
+    .logo{display:grid;place-items:center;gap:10px}
+    .logo img{height:68px;width:auto;border-radius:6px}
+    .company{font-weight:800;color:#312e81;text-align:center;letter-spacing:.2px}
+    h1{font-size:22px;line-height:1.2;margin:14px 0 10px;text-align:center}
+    .role{color:#4c1d95;text-align:center;margin:0;font-size:14px;font-weight:700}
+    .role.en{margin-top:4px;color:#6b7280;font-weight:600}
+    .btn-primary{display:block;width:88%;margin:14px auto 12px;background:var(--btn);color:var(--btnText);padding:14px 18px;border:none;border-radius:999px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+    .list{padding:8px 12px 22px}
+    .item{display:flex;align-items:center;gap:14px;padding:14px 16px;margin:10px 0;background:var(--tile);border-radius:16px;text-decoration:none;color:inherit;border:1px solid var(--tileBorder)}
+    .icon{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:20px;background:var(--icon)}
+    .item b{font-size:16px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 18px 20px}
+    .chip{border:1px solid var(--chipBorder);border-radius:999px;padding:10px 12px;text-align:center;text-decoration:none;color:#111827;background:var(--chip)}
+    .foot{text-align:center;color:#6b7280;font-size:12px;padding:0 12px 16px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="header">
+        <div class="logo">
+          <img src="logo_wsg.png" alt="WSG Logo"/>
+          <div class="company">WSG COMPANY LIMITED</div>
+        </div>
+        <h1>Supakit Gajaseni</h1>
+        <p class="role th">กรรมการผู้จัดการ</p>
+        
+        <a class="btn-primary" id="saveContact" href="Supakit_Gajaseni_WSG.vcf" download>Save Contact</a>
+      </div>
+
+      <div class="list">
+        <a class="item" href="tel:+66944569365">
+          <span class="icon">📞</span>
+          <div><b>Call (Mobile)</b><div class="sub">+66 94 456 9365</div></div>
+        </a>
+        <a class="item" href="tel:+6623733043">
+          <span class="icon">🏢</span>
+          <div><b>Call (Office)</b><div class="sub">+66 2 373 3043</div></div>
+        </a>
+        <a class="item" href="mailto:supakit@wsgthai.com?subject=Contact%20via%20Digital%20Card">
+          <span class="icon">✉️</span>
+          <div><b>Email</b><div class="sub">supakit@wsgthai.com</div></div>
+        </a>
+        <div class="grid">
+          <a class="chip" href="https://www.wsgthai.com" target="_blank" rel="noopener">🌐 Website</a>
+          <a class="chip" href="https://maps.google.com/?q=112%20Soi%20Ramkhamhaeng%20112%2C%20Saphansoong%2C%20Saphansoong%2C%20Bangkok%2010240" target="_blank" rel="noopener">📍 Map</a>
+        </div>
+      </div>
+      <div class="foot">WSG COMPANY LIMITED • 112 Soi Ramkhamhaeng 112, Saphansoong, Saphansoong, Bangkok 10240 • Tel: +66 2 373 3043 • Fax: 02-373-3044</div>
+    </div>
+  </div>
+</body>
+</html>
